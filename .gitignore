@@ -1,0 +1,29 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+*.swp
+*.swo
+
+# Angular
+dist/
+node_modules/
+*.tmp
+*.log
+.DS_Store
+.angular/
+.cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment files
+.env
+*.env.local
+*.env.*.local
